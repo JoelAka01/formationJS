@@ -1,0 +1,30 @@
+# Update the HTML page to include JavaScript code that does the following:
+
+Declare a variable using let and assign it the value 10.
+Declare a constant using const and assign it the value 20.
+Display the values of both the variable and the constant as text within the HTML page.
+Requirements
+
+Declare a variable using `let` and assign it the value `10`. Display this value inside the <p> element with id `letVariable`.
+
+Declare a constant using `const` and assign it the value `20`. Display this value inside the <p> element with id `constVariable`.
+
+
+# innerText vs textContent
+
+## textContent
+- Gets/sets **all text**
+- Includes **hidden elements**
+- Ignores CSS
+- Faster
+- Does NOT trigger layout reflow
+
+## innerText
+- Gets/sets **visible text only**
+- Respects CSS (ignores hidden elements)
+- Slower
+- Triggers layout reflow
+
+## Quick Rule
+Use `textContent` in most cases.
+Use `innerText` only when you need what the user actually sees.

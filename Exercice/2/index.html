@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+
+<head>
+  <title>Practice JavaScript</title>
+</head>
+
+<body>
+  <h1 id="heading">Welcome</h1>
+  <button id="changeBtn" onclick="changeStuff()">Click Me</button>
+
+<script>
+
+let heading = document.getElementById("heading");
+let button = document.getElementById("changeBtn");
+
+function changeStuff(){
+heading.innerText = "JavaScript is Fun!";
+document.body.style.backgroundColor = "lightgreen";
+
+}
+
+</script>
+
+</body>
+</html>
