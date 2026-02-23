@@ -1,0 +1,57 @@
+# Operators, Assignment, Arithmetic & Math
+
+## Complete the JavaScript code to perform basic arithmetic operations and update the results in the HTML.
+
+Requirements
+
+The span with id 'additionResult' should show the sum of 10 and 20.
+
+The span with id 'subtractionResult' should show the result of subtracting 20 from 10.
+
+The span with id 'multiplicationResult' should show the product of 10 and 20.
+
+The span with id 'divisionResult' should show the result of dividing 10 by 20.
+
+## code by me 
+
+<!doctype html>
+<html>
+  <head>
+    <title>Operators Challenge</title>
+  </head>
+  <body>
+    <h1>Operators Challenge</h1>
+    <p>Number 1: <span id='num1'>10</span></p>
+    <p>Number 2: <span id='num2'>20</span></p>
+    <p>Addition: <span id='additionResult'></span></p>
+    <p>Subtraction: <span id='subtractionResult'></span></p>
+    <p>Multiplication: <span id='multiplicationResult'></span></p>
+    <p>Division: <span id='divisionResult'></span></p>
+    <script>
+
+      // Add your JavaScript code here to perform arithmetic operations
+        let num1 = getElementById('num1');
+        let num2 = getElementById('num2');
+        let addition = num1 + num2;
+        let subtraction = num1 - num2;
+        let multiplication = num1 * num2;
+        let division = num1 / num2;
+
+      // and update the respective spans with the results.
+
+       document.getElementById('additionResult').textContent = addition;
+        document.getElementById('subtractionResult').textContent = subtraction;
+        document.getElementById('multiplicationResult').textContent = multiplication;
+        document.getElementById('divisionResult').textContent = division;
+    </script>
+  </body>
+</html>
+
+# correction 
+
+Il manque document. devant getElementById
+
+Tu récupères les éléments HTML, mais pas leurs valeurs numériques (il faut utiliser .textContent et convertir en nombre)
+
+## Pourquoi on utilise Number() ?
+Parce que .textContent retourne une chaîne de caractères. Sans conversion, "10" + "20" donnerait "1020" au lieu de 30.

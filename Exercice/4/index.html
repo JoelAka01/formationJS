@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Operators Challenge</title>
+  </head>
+  <body>
+    <h1>Operators Challenge</h1>
+    <p>Number 1: <span id='num1'>10</span></p>
+    <p>Number 2: <span id='num2'>20</span></p>
+    <p>Addition: <span id='additionResult'></span></p>
+    <p>Subtraction: <span id='subtractionResult'></span></p>
+    <p>Multiplication: <span id='multiplicationResult'></span></p>
+    <p>Division: <span id='divisionResult'></span></p>
+    <script>
+
+      // Add your JavaScript code here to perform arithmetic operations
+        let num1 = Number(document.getElementById('num1').textContent);
+        let num2 = Number(document.getElementById('num2').textContent);
+
+        let addition = num1 + num2;
+        let subtraction = num1 - num2;
+        let multiplication = num1 * num2;
+        let division = num1 / num2;
+
+      // and update the respective spans with the results.
+
+       document.getElementById('additionResult').textContent = addition;
+        document.getElementById('subtractionResult').textContent = subtraction;
+        document.getElementById('multiplicationResult').textContent = multiplication;
+        document.getElementById('divisionResult').textContent = division;
+    </script>
+  </body>
+</html>

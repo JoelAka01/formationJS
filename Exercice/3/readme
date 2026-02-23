@@ -28,3 +28,5 @@ Declare a constant using `const` and assign it the value `20`. Display this valu
 ## Quick Rule
 Use `textContent` in most cases.
 Use `innerText` only when you need what the user actually sees.
+
+https://www.w3schools.com/jsref/prop_html_innerhtml.asp
