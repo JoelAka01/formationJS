@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+
+<head>
+  <title>Loops & Iterables Challenge</title>
+</head>
+
+<body>
+  <h1>Loops & Iterables Challenge</h1>
+  <input type='text' id='inputString' placeholder='Enter a string' />
+  <button id='countButton'>Count</button>
+  <p id='letteraCount'>0</p>
+  <script>
+    document.getElementById('countButton').addEventListener('click', () => {
+      const inputString = document.getElementById('inputString').value;
+      // Add your JavaScript code here
+      let len = inputString.length ;
+      let j = 0 ;
+      for(i = 0 ; i < len ; i++){
+          if (inputString [i] === "a") {
+            j++
+          }
+      }
+      document.getElementById('letteraCount').textContent = j;
+
+    });
+
+  </script>
+</body>
+
+</html>

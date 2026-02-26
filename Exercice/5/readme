@@ -1,0 +1,11 @@
+# Loops & Iterables
+
+
+## Hint
+
+Implement JavaScript loops to count the number of occurrences of the letter 'a' in the given string and display the count in the paragraph with the ID letteraCount.
+
+
+## Requirements
+
+The script should correctly count the number of occurrences of letter 'a' and display it in <p> with id 'letteraCount'
